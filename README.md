@@ -1,0 +1,2 @@
+# Bot
+A funcionár
